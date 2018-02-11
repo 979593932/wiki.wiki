@@ -1,4 +1,4 @@
-Welcome to the wiki wiki!
+1. Welcome to the wiki wiki!
 # 1.jQuery语法：
 $(selector选择器).action()
 ## 1.1 练习
